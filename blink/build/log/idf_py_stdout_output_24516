@@ -1,0 +1,142 @@
+Command: D:\mugdho\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe D:/mugdho/Espressif/frameworks/esp-idf-v5.5/tools/idf_monitor.py -p socket://localhost:5555 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 D:\mugdho\IOT\esp-idf\blink\build\blink.elf D:\mugdho\IOT\esp-idf\blink\build\bootloader\bootloader.elf --force-color -m 'D:\mugdho\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'D:\mugdho\Espressif\frameworks\esp-idf-v5.5\tools\idf.py' '-B' 'd:\mugdho\IOT\esp-idf\blink\build'
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+entry 0x40080638
+[0;32mI (736) boot: ESP-IDF v5.5 2nd stage bootloader[0m
+[0;32mI (739) boot: compile time Sep  8 2025 14:44:38[0m
+[0;32mI (739) boot: Multicore bootloader[0m
+[0;32mI (823) boot: chip revision: v3.0[0m
+[0;32mI (827) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (827) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (828) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (841) boot: Enabling RNG early entropy source...[0m
+[0;32mI (861) boot: Partition Table:[0m
+[0;32mI (861) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (862) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (863) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (864) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (876) boot: End of partition table[0m
+[0;32mI (953) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=07c38h ( 31800) map[0m
+[0;32mI (1066) esp_image: segment 1: paddr=00017c60 vaddr=3ff80000 size=00020h (    32) load[0m
+[0;32mI (1110) esp_image: segment 2: paddr=00017c88 vaddr=3ffb0000 size=02208h (  8712) load[0m
+[0;32mI (1153) esp_image: segment 3: paddr=00019e98 vaddr=40080000 size=06180h ( 24960) load[0m
+[0;32mI (1199) esp_image: segment 4: paddr=00020020 vaddr=400d0020 size=10638h ( 67128) map[0m
+[0;32mI (1247) esp_image: segment 5: paddr=00030660 vaddr=40086180 size=06a38h ( 27192) load[0m
+[0;32mI (1368) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (1369) boot: Disabling RNG early entropy source...[0m
+[0;32mI (1400) cpu_start: Multicore app[0m
+[0;32mI (2482) cpu_start: Pro cpu start user code[0m
+[0;32mI (2484) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (2484) app_init: Application information:[0m
+[0;32mI (2485) app_init: Project name:     blink[0m
+[0;32mI (2486) app_init: App version:      1[0m
+[0;32mI (2486) app_init: Compile time:     Sep  8 2025 14:43:56[0m
+[0;32mI (2487) app_init: ELF file SHA256:  33c211580...[0m
+[0;32mI (2488) app_init: ESP-IDF:          v5.5[0m
+[0;32mI (2489) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (2489) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (2490) efuse_init: Chip rev:         v3.0[0m
+[0;32mI (2492) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (2496) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (2498) heap_init: At 3FFB2A70 len 0002D590 (181 KiB): DRAM[0m
+[0;32mI (2499) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (2500) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (2501) heap_init: At 4008CBB8 len 00013448 (77 KiB): IRAM[0m
+[0;32mI (2604) spi_flash: detected chip: winbond[0m
+[0;32mI (2621) spi_flash: flash io: dio[0m
+[0;32mI (2655) main_task: Started on CPU0[0m
+[0;32mI (2675) main_task: Calling app_main()[0m
+[0;32mI (2675) example: Example configured to blink GPIO LED![0m
+[0;32mI (2675) example: Turning the LED OFF![0m
+[0;32mI (3675) example: Turning the LED ON![0m
+[0;32mI (4675) example: Turning the LED OFF![0m
+[0;32mI (5675) example: Turning the LED ON![0m
+[0;32mI (6675) example: Turning the LED OFF![0m
+[0;32mI (7675) example: Turning the LED ON![0m
+[0;32mI (8675) example: Turning the LED OFF![0m
+[0;32mI (9675) example: Turning the LED ON![0m
+[0;32mI (10675) example: Turning the LED OFF![0m
+[0;32mI (11675) example: Turning the LED ON![0m
+[0;32mI (12675) example: Turning the LED OFF![0m
+[0;32mI (13675) example: Turning the LED ON![0m
+[0;32mI (14675) example: Turning the LED OFF![0m
+[0;32mI (15675) example: Turning the LED ON![0m
+[0;32mI (16675) example: Turning the LED OFF![0m
+[0;32mI (17675) example: Turning the LED ON![0m
+[0;32mI (18675) example: Turning the LED OFF![0m
+[0;32mI (19675) example: Turning the LED ON![0m
+[0;32mI (20675) example: Turning the LED OFF![0m
+[0;32mI (21675) example: Turning the LED ON![0m
+[0;32mI (22675) example: Turning the LED OFF![0m
+[0;32mI (23675) example: Turning the LED ON![0m
+[0;32mI (24675) example: Turning the LED OFF![0m
+[0;32mI (25675) example: Turning the LED ON![0m
+[0;32mI (26675) example: Turning the LED OFF![0m
+[0;32mI (27675) example: Turning the LED ON![0m
+[0;32mI (28675) example: Turning the LED OFF![0m
+[0;32mI (29675) example: Turning the LED ON![0m
+[0;32mI (30675) example: Turning the LED OFF![0m
+[0;32mI (31675) example: Turning the LED ON![0m
+[0;32mI (32675) example: Turning the LED OFF![0m
+[0;32mI (33675) example: Turning the LED ON![0m
+[0;32mI (34675) example: Turning the LED OFF![0m
+[0;32mI (35675) example: Turning the LED ON![0m
+[0;32mI (36675) example: Turning the LED OFF![0m
+[0;32mI (37675) example: Turning the LED ON![0m
+[0;32mI (38675) example: Turning the LED OFF![0m
+[0;32mI (39675) example: Turning the LED ON![0m
+[0;32mI (40675) example: Turning the LED OFF![0m
+[0;32mI (41675) example: Turning the LED ON![0m
+[0;32mI (42675) example: Turning the LED OFF![0m
+[0;32mI (43675) example: Turning the LED ON![0m
+[0;32mI (44675) example: Turning the LED OFF![0m
+[0;32mI (45675) example: Turning the LED ON![0m
+[0;32mI (46675) example: Turning the LED OFF![0m
+[0;32mI (47675) example: Turning the LED ON![0m
+[0;32mI (48675) example: Turning the LED OFF![0m
+[0;32mI (49675) example: Turning the LED ON![0m
+[0;32mI (50675) example: Turning the LED OFF![0m
+[0;32mI (51675) example: Turning the LED ON![0m
+[0;32mI (52675) example: Turning the LED OFF![0m
+[0;32mI (53675) example: Turning the LED ON![0m
+[0;32mI (54675) example: Turning the LED OFF![0m
+[0;32mI (55675) example: Turning the LED ON![0m
+[0;32mI (56675) example: Turning the LED OFF![0m
+[0;32mI (57675) example: Turning the LED ON![0m
+[0;32mI (58675) example: Turning the LED OFF![0m
+[0;32mI (59675) example: Turning the LED ON![0m
+[0;32mI (60675) example: Turning the LED OFF![0m
+[0;32mI (61675) example: Turning the LED ON![0m
+[0;32mI (62675) example: Turning the LED OFF![0m
+[0;32mI (63675) example: Turning the LED ON![0m
+[0;32mI (64675) example: Turning the LED OFF![0m
+[0;32mI (65675) example: Turning the LED ON![0m
+[0;32mI (66675) example: Turning the LED OFF![0m
+[0;32mI (67675) example: Turning the LED ON![0m
+[0;32mI (68675) example: Turning the LED OFF![0m
+[0;32mI (69675) example: Turning the LED ON![0m
+[0;32mI (70675) example: Turning the LED OFF![0m
+[0;32mI (71675) example: Turning the LED ON![0m
+[0;32mI (72675) example: Turning the LED OFF![0m
+[0;32mI (73675) example: Turning the LED ON![0m
+[0;32mI (74675) example: Turning the LED OFF![0m
+[0;32mI (75675) example: Turning the LED ON![0m
+[0;32mI (76675) example: Turning the LED OFF![0m
+[0;32mI (77675) example: Turning the LED ON![0m
+[0;32mI (78675) example: Turning the LED OFF![0m
+[0;32mI (79675) example: Turning the LED ON![0m
+[0;32mI (80675) example: Turning the LED OFF![0m
+[0;32mI (81675) example: Turning the LED ON![0m
+[0;32mI (82675) example: Turning the LED OFF![0m
+[0;32mI (83675) example: Turning the LED ON![0m
+[0;32mI (84675) example: Turning the LED OFF![0m
+[0;32mI (85675) example: Turning the LED ON![0m
+[0;32mI (86675) exa

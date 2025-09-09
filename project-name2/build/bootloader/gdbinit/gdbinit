@@ -1,0 +1,2 @@
+source D:/mugdho/IOT/esp-idf/project-name2/build/bootloader/gdbinit/symbols
+source D:/mugdho/IOT/esp-idf/project-name2/build/bootloader/gdbinit/connect

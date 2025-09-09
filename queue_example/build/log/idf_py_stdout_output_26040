@@ -1,0 +1,285 @@
+Command: D:\mugdho\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe D:/mugdho/Espressif/frameworks/esp-idf-v5.5/tools/idf_monitor.py -p socket://localhost:5555 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 D:\mugdho\IOT\esp-idf\queue_example\build\project-name.elf D:\mugdho\IOT\esp-idf\queue_example\build\bootloader\bootloader.elf --force-color -m 'D:\mugdho\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'D:\mugdho\Espressif\frameworks\esp-idf-v5.5\tools\idf.py' '-B' 'd:\mugdho\IOT\esp-idf\queue_example\build'
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+entry 0x40080638
+[0;32mI (731) boot: ESP-IDF v5.5 2nd stage bootloader[0m
+[0;32mI (733) boot: compile time Sep  8 2025 16:17:37[0m
+[0;32mI (734) boot: Multicore bootloader[0m
+[0;32mI (814) boot: chip revision: v3.0[0m
+[0;32mI (818) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (819) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (819) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (840) boot: Enabling RNG early entropy source...[0m
+[0;32mI (862) boot: Partition Table:[0m
+[0;32mI (863) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (864) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (865) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (866) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (877) boot: End of partition table[0m
+[0;32mI (956) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=07518h ( 29976) map[0m
+[0;32mI (1061) esp_image: segment 1: paddr=00017540 vaddr=3ff80000 size=00020h (    32) load[0m
+[0;32mI (1104) esp_image: segment 2: paddr=00017568 vaddr=3ffb0000 size=021e8h (  8680) load[0m
+[0;32mI (1146) esp_image: segment 3: paddr=00019758 vaddr=40080000 size=068c0h ( 26816) load[0m
+[0;32mI (1195) esp_image: segment 4: paddr=00020020 vaddr=400d0020 size=0fa60h ( 64096) map[0m
+[0;32mI (1244) esp_image: segment 5: paddr=0002fa88 vaddr=400868c0 size=06398h ( 25496) load[0m
+[0;32mI (1384) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (1385) boot: Disabling RNG early entropy source...[0m
+[0;32mI (1417) cpu_start: Multicore app[0m
+[0;32mI (2550) cpu_start: Pro cpu start user code[0m
+[0;32mI (2553) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (2554) app_init: Application information:[0m
+[0;32mI (2555) app_init: Project name:     project-name[0m
+[0;32mI (2563) app_init: App version:      1[0m
+[0;32mI (2564) app_init: Compile time:     Sep  8 2025 16:16:43[0m
+[0;32mI (2565) app_init: ELF file SHA256:  5a0a57742...[0m
+[0;32mI (2566) app_init: ESP-IDF:          v5.5[0m
+[0;32mI (2567) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (2568) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (2569) efuse_init: Chip rev:         v3.0[0m
+[0;32mI (2578) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (2581) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (2582) heap_init: At 3FFB2A58 len 0002D5A8 (181 KiB): DRAM[0m
+[0;32mI (2583) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (2584) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (2585) heap_init: At 4008CC58 len 000133A8 (76 KiB): IRAM[0m
+[0;32mI (2688) spi_flash: detected chip: winbond[0m
+[0;32mI (2705) spi_flash: flash io: dio[0m
+[0;32mI (2736) main_task: Started on CPU0[0m
+[0;32mI (2756) main_task: Calling app_main()[0m
+Sender: sending 0
+[0;32mI (2756) main_task: Returned from app_main()[0m
+Receiver: got 0
+Sender: sending 1
+Receiver: got 1
+Sender: sending 2
+Receiver: got 2
+Sender: sending 3
+Receiver: got 3
+Sender: sending 4
+Receiver: got 4
+Sender: sending 5
+Receiver: got 5
+Sender: sending 6
+Receiver: got 6
+Sender: sending 7
+Receiver: got 7
+Sender: sending 8
+Receiver: got 8
+Sender: sending 9
+Receiver: got 9
+Sender: sending 10
+Receiver: got 10
+Sender: sending 11
+Receiver: got 11
+Sender: sending 12
+Receiver: got 12
+Sender: sending 13
+Receiver: got 13
+Sender: sending 14
+Receiver: got 14
+Sender: sending 15
+Receiver: got 15
+Sender: sending 16
+Receiver: got 16
+Sender: sending 17
+Receiver: got 17
+Sender: sending 18
+Receiver: got 18
+Sender: sending 19
+Receiver: got 19
+Sender: sending 20
+Receiver: got 20
+Sender: sending 21
+Receiver: got 21
+Sender: sending 22
+Receiver: got 22
+Sender: sending 23
+Receiver: got 23
+Sender: sending 24
+Receiver: got 24
+Sender: sending 25
+Receiver: got 25
+Sender: sending 26
+Receiver: got 26
+Sender: sending 27
+Receiver: got 27
+Sender: sending 28
+Receiver: got 28
+Sender: sending 29
+Receiver: got 29
+Sender: sending 30
+Receiver: got 30
+Sender: sending 31
+Receiver: got 31
+Sender: sending 32
+Receiver: got 32
+Sender: sending 33
+Receiver: got 33
+Sender: sending 34
+Receiver: got 34
+Sender: sending 35
+Receiver: got 35
+Sender: sending 36
+Receiver: got 36
+Sender: sending 37
+Receiver: got 37
+Sender: sending 38
+Receiver: got 38
+Sender: sending 39
+Receiver: got 39
+Sender: sending 40
+Receiver: got 40
+Sender: sending 41
+Receiver: got 41
+Sender: sending 42
+Receiver: got 42
+Sender: sending 43
+Receiver: got 43
+Sender: sending 44
+Receiver: got 44
+Sender: sending 45
+Receiver: got 45
+Sender: sending 46
+Receiver: got 46
+Sender: sending 47
+Receiver: got 47
+Sender: sending 48
+Receiver: got 48
+Sender: sending 49
+Receiver: got 49
+Sender: sending 50
+Receiver: got 50
+Sender: sending 51
+Receiver: got 51
+Sender: sending 52
+Receiver: got 52
+Sender: sending 53
+Receiver: got 53
+Sender: sending 54
+Receiver: got 54
+Sender: sending 55
+Receiver: got 55
+Sender: sending 56
+Receiver: got 56
+Sender: sending 57
+Receiver: got 57
+Sender: sending 58
+Receiver: got 58
+Sender: sending 59
+Receiver: got 59
+Sender: sending 60
+Receiver: got 60
+Sender: sending 61
+Receiver: got 61
+Sender: sending 62
+Receiver: got 62
+Sender: sending 63
+Receiver: got 63
+Sender: sending 64
+Receiver: got 64
+Sender: sending 65
+Receiver: got 65
+Sender: sending 66
+Receiver: got 66
+Sender: sending 67
+Receiver: got 67
+Sender: sending 68
+Receiver: got 68
+Sender: sending 69
+Receiver: got 69
+Sender: sending 70
+Receiver: got 70
+Sender: sending 71
+Receiver: got 71
+Sender: sending 72
+Receiver: got 72
+Sender: sending 73
+Receiver: got 73
+Sender: sending 74
+Receiver: got 74
+Sender: sending 75
+Receiver: got 75
+Sender: sending 76
+Receiver: got 76
+Sender: sending 77
+Receiver: got 77
+Sender: sending 78
+Receiver: got 78
+Sender: sending 79
+Receiver: got 79
+Sender: sending 80
+Receiver: got 80
+Sender: sending 81
+Receiver: got 81
+Sender: sending 82
+Receiver: got 82
+Sender: sending 83
+Receiver: got 83
+Sender: sending 84
+Receiver: got 84
+Sender: sending 85
+Receiver: got 85
+Sender: sending 86
+Receiver: got 86
+Sender: sending 87
+Receiver: got 87
+Sender: sending 88
+Receiver: got 88
+Sender: sending 89
+Receiver: got 89
+Sender: sending 90
+Receiver: got 90
+Sender: sending 91
+Receiver: got 91
+Sender: sending 92
+Receiver: got 92
+Sender: sending 93
+Receiver: got 93
+Sender: sending 94
+Receiver: got 94
+Sender: sending 95
+Receiver: got 95
+Sender: sending 96
+Receiver: got 96
+Sender: sending 97
+Receiver: got 97
+Sender: sending 98
+Receiver: got 98
+Sender: sending 99
+Receiver: got 99
+Sender: sending 100
+Receiver: got 100
+Sender: sending 101
+Receiver: got 101
+Sender: sending 102
+Receiver: got 102
+Sender: sending 103
+Receiver: got 103
+Sender: sending 104
+Receiver: got 104
+Sender: sending 105
+Receiver: got 105
+Sender: sending 106
+Receiver: got 106
+Sender: sending 107
+Receiver: got 107
+Sender: sending 108
+Receiver: got 108
+Sender: sending 109
+Receiver: got 109
+Sender: sending 110
+Receiver: got 110
+Sender: sending 111
+Receiver: got 111
+Sender: sending 112
+Receiver: got 112
+Sender: sending 113
+Receiver: got 113

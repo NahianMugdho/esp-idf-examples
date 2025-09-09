@@ -1,0 +1,135 @@
+Command: D:\mugdho\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe D:/mugdho/Espressif/frameworks/esp-idf-v5.5/tools/idf_monitor.py -p socket://localhost:5555 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 D:\mugdho\IOT\esp-idf\project-name2\build\project-name.elf D:\mugdho\IOT\esp-idf\project-name2\build\bootloader\bootloader.elf --force-color -m 'D:\mugdho\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'D:\mugdho\Espressif\frameworks\esp-idf-v5.5\tools\idf.py' '-B' 'd:\mugdho\IOT\esp-idf\project-name2\build'
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+entry 0x40080638
+[0;32mI (754) boot: ESP-IDF v5.5 2nd stage bootloader[0m
+[0;32mI (756) boot: compile time Sep  8 2025 15:49:38[0m
+[0;32mI (757) boot: Multicore bootloader[0m
+[0;32mI (847) boot: chip revision: v3.0[0m
+[0;32mI (850) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (851) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (852) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (869) boot: Enabling RNG early entropy source...[0m
+[0;32mI (888) boot: Partition Table:[0m
+[0;32mI (888) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (890) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (891) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (892) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (903) boot: End of partition table[0m
+[0;32mI (985) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=07c50h ( 31824) map[0m
+[0;32mI (1070) esp_image: segment 1: paddr=00017c78 vaddr=3ff80000 size=00020h (    32) load[0m
+[0;32mI (1118) esp_image: segment 2: paddr=00017ca0 vaddr=3ffb0000 size=02208h (  8712) load[0m
+[0;32mI (1161) esp_image: segment 3: paddr=00019eb0 vaddr=40080000 size=06168h ( 24936) load[0m
+[0;32mI (1216) esp_image: segment 4: paddr=00020020 vaddr=400d0020 size=10720h ( 67360) map[0m
+[0;32mI (1269) esp_image: segment 5: paddr=00030748 vaddr=40086168 size=06b44h ( 27460) load[0m
+[0;32mI (1378) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (1379) boot: Disabling RNG early entropy source...[0m
+[0;32mI (1410) cpu_start: Multicore app[0m
+[0;32mI (2492) cpu_start: Pro cpu start user code[0m
+[0;32mI (2495) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (2497) app_init: Application information:[0m
+[0;32mI (2497) app_init: Project name:     project-name[0m
+[0;32mI (2498) app_init: App version:      1[0m
+[0;32mI (2498) app_init: Compile time:     Sep  8 2025 15:52:12[0m
+[0;32mI (2499) app_init: ELF file SHA256:  d80e8483f...[0m
+[0;32mI (2500) app_init: ESP-IDF:          v5.5[0m
+[0;32mI (2500) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (2501) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (2502) efuse_init: Chip rev:         v3.0[0m
+[0;32mI (2504) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (2507) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (2508) heap_init: At 3FFB2A78 len 0002D588 (181 KiB): DRAM[0m
+[0;32mI (2509) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (2510) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (2512) heap_init: At 4008CCAC len 00013354 (76 KiB): IRAM[0m
+[0;32mI (2612) spi_flash: detected chip: winbond[0m
+[0;32mI (2629) spi_flash: flash io: dio[0m
+[0;32mI (2657) main_task: Started on CPU0[0m
+[0;32mI (2667) main_task: Calling app_main()[0m
+LED: ON
+UART Task received LED state: ON
+[0;32mI (2687) main_task: Returned from app_main()[0m
+LED: OFF
+UART Task received LED state: OFF
+LED: ON
+UART Task received LED state: ON
+LED: OFF
+UART Task received LED state: OFF
+LED: ON
+UART Task received LED state: ON
+LED: OFF
+UART Task received LED state: OFF
+LED: ON
+UART Task received LED state: ON
+LED: OFF
+UART Task received LED state: OFF
+LED: ON
+UART Task received LED state: ON
+LED: OFF
+UART Task received LED state: OFF
+LED: ON
+UART Task received LED state: ON
+LED: OFF
+UART Task received LED state: OFF
+LED: ON
+UART Task received LED state: ON
+LED: OFF
+UART Task received LED state: OFF
+LED: ON
+UART Task received LED state: ON
+LED: OFF
+UART Task received LED state: OFF
+LED: ON
+UART Task received LED state: ON
+LED: OFF
+UART Task received LED state: OFF
+LED: ON
+UART Task received LED state: ON
+LED: OFF
+UART Task received LED state: OFF
+LED: ON
+UART Task received LED state: ON
+LED: OFF
+UART Task received LED state: OFF
+LED: ON
+UART Task received LED state: ON
+LED: OFF
+UART Task received LED state: OFF
+LED: ON
+UART Task received LED state: ON
+LED: OFF
+UART Task received LED state: OFF
+LED: ON
+UART Task received LED state: ON
+LED: OFF
+UART Task received LED state: OFF
+LED: ON
+UART Task received LED state: ON
+LED: OFF
+UART Task received LED state: OFF
+LED: ON
+UART Task received LED state: ON
+LED: OFF
+UART Task received LED state: OFF
+LED: ON
+UART Task received LED state: ON
+LED: OFF
+UART Task received LED state: OFF
+LED: ON
+UART Task received LED state: ON
+LED: OFF
+UART Task received LED state: OFF
+LED: ON
+UART Task received LED state: ON
+LED: OFF
+UART Task received LED state: OFF
+LED: ON
+UART Task received LED state: ON
